@@ -1,0 +1,6 @@
+{
+  "name": "9-р анги: Шугаман тэнцэтгэл биш — Дасгал ажлын хуудас",
+  "description": "9-р ангийн Математикийн хичээлийн Шугаман тэнцэтгэл биш сэдэвт интерактив болон хэвлэх боломжтой дасгал ажлын хуудас.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
